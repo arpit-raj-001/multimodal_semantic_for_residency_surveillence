@@ -1,0 +1,17 @@
+torch
+torchvision
+transformers
+accelerate
+opencv-python
+Pillow
+faiss-cpu
+notebook
+ipywidgets
+matplotlib
+seaborn
+umap-learn
+scikit-learn
+numpy
+tqdm
+PyYAML
+streamlit
